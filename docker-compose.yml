@@ -1,0 +1,9 @@
+services:
+  proxy:
+    build:
+      dockerfile: Dockerfile
+    restart: always
+    ports:
+      - "4141:4141"
+    env_file:
+      - path: ".env"
